@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1754599165792,
+  "lastUpdate": 1754650231085,
   "repoUrl": "https://github.com/paritytech/polkadot-sdk",
   "entries": {
     "availability-recovery-regression-bench": [
@@ -66915,6 +66915,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "test-environment",
             "value": 0.1992947919666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "5588131+kianenigma@users.noreply.github.com",
+            "name": "Kian Paimani",
+            "username": "kianenigma"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "c40b36c3a7c208f9a6837b80812473af3d9ba7f7",
+          "message": "Cleanup staking try states + fix min bonds (#9415)\n\nCo-authored-by: cmd[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+          "timestamp": "2025-08-08T09:25:18Z",
+          "tree_id": "6f1e8993c14fa59502c2a975c3bbe1d6d991ad61",
+          "url": "https://github.com/paritytech/polkadot-sdk/commit/c40b36c3a7c208f9a6837b80812473af3d9ba7f7"
+        },
+        "date": 1754650213916,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Received from peers",
+            "value": 307203,
+            "unit": "KiB"
+          },
+          {
+            "name": "Sent to peers",
+            "value": 1.6666666666666665,
+            "unit": "KiB"
+          },
+          {
+            "name": "availability-recovery",
+            "value": 11.232672244733335,
+            "unit": "seconds"
+          },
+          {
+            "name": "test-environment",
+            "value": 0.19704781859999998,
             "unit": "seconds"
           }
         ]
